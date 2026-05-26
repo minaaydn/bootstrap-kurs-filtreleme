@@ -1,0 +1,19 @@
+body {
+  background-color: #f5f7fa;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.badge {
+  width: fit-content;
+}
